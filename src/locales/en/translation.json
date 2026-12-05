@@ -15,7 +15,8 @@
   },
   "search": {
     "placeholder": "Search through thousands of movies...",
-    "clear": "Clear search"
+    "clear": "Clear search",
+    "label": "Search movies"
   },
   "errors": {
     "fetchMovies": "Error fetching movies. Please try again later."
@@ -82,5 +83,8 @@
   "footer": {
     "credits": "Data & credits",
     "tmdbNotice": "This product uses the TMDB API but is not endorsed or certified by TMDB."
+  },
+  "spinner": {
+    "loading": "Loading"
   }
 }

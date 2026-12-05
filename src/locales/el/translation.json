@@ -15,7 +15,8 @@
   },
   "search": {
     "placeholder": "Αναζήτησε ανάμεσα σε χιλιάδες ταινίες...",
-    "clear": "Καθαρισμός αναζήτησης"
+    "clear": "Καθαρισμός αναζήτησης",
+    "label": "Αναζήτηση ταινιών"
   },
   "errors": {
     "fetchMovies": "Σφάλμα κατά τη φόρτωση των ταινιών. Δοκίμασε ξανά αργότερα."
@@ -82,5 +83,8 @@
   "footer": {
     "credits": "Δεδομένα & αναφορές",
     "tmdbNotice": "This product uses the TMDB API but is not endorsed or certified by TMDB."
+  },
+  "spinner": {
+    "loading": "Φόρτωση"
   }
 }
