@@ -5,7 +5,10 @@ const Search = ({ searchTerm, setSearchTerm, onClear }) => {
   const { t } = useTranslation();
 
   return (
-    <div className="relative z-20 mt-0 w-full max-w-2xl rounded-3xl border border-white/10 bg-white/5 px-4 py-1">
+    <div
+      role="search"
+      className="relative z-20 mt-0 w-full max-w-2xl rounded-3xl border border-white/10 bg-white/5 px-4 py-1"
+    >
       <div className="relative flex items-center">
         <img
           src={searchIcon}
@@ -14,10 +17,15 @@ const Search = ({ searchTerm, setSearchTerm, onClear }) => {
         />
 
         <input
-          type="text"
+          type="search"
+          name="search"
+          aria-label={t("search.label")}
           placeholder={t("search.placeholder")}
           value={searchTerm}
           onChange={(e) => setSearchTerm(e.target.value)}
+          autoComplete="off"
+          spellCheck={false}
+          enterKeyHint="search"
           className="w-full bg-transparent py-2 pl-10 text-base text-white outline-none placeholder:text-light-200 sm:pr-10"
         />
 
