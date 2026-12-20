@@ -12,6 +12,7 @@ import Search from "./components/Search.jsx";
 import Spinner from "./components/Spinner.jsx";
 import MovieCard from "./components/MovieCard.jsx";
 import MovieModal from "./components/MovieModal.jsx";
+import Surprise from "./components/surprise/Surprise.jsx";
 import Footer from "./components/Footer.jsx";
 import MovieFilters, {
   DEFAULT_MOVIE_FILTERS,
@@ -222,6 +223,14 @@ const App = () => {
     setSelectedMovie(movie);
   };
 
+  // Same as handleSelectMovie, but the trigger is passed in directly because
+  // the "Surprise me" button lives inside the Surprise component.
+  const handleSelectSurpriseMovie = (movie, trigger) => {
+    lastTriggerRef.current = trigger;
+
+    setSelectedMovie(movie);
+  };
+
   const handleCloseModal = () => {
     setSelectedMovie(null);
 
@@ -317,6 +326,12 @@ const App = () => {
             onApply={handleApplyFilters}
             onReset={handleResetFilters}
             disabled={isSearchActive}
+          />
+
+          <Surprise
+            filters={isSearchActive ? DEFAULT_MOVIE_FILTERS : appliedFilters}
+            fallbackMovies={movieList}
+            onSelectMovie={handleSelectSurpriseMovie}
           />
 
           {isLoading && movieList.length === 0 ? (
