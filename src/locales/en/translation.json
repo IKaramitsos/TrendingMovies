@@ -86,5 +86,32 @@
   },
   "spinner": {
     "loading": "Loading"
+  },
+  "surprise": {
+    "button": "Surprise me",
+    "bannerTitle": "Can't decide what to watch?",
+    "bannerText": "Open a mystery case and let luck pick a movie for you.",
+    "dialogTitle": "Mystery Case",
+    "phases": {
+      "getReady": "Get ready…",
+      "shuffling": "Shuffling the reels…",
+      "spinning": "Good luck…"
+    },
+    "revealedPrefix": "You unboxed",
+    "rarity": {
+      "common": "Common",
+      "rare": "Rare",
+      "epic": "Epic",
+      "mythic": "Mythic",
+      "legendary": "Legendary"
+    },
+    "viewDetails": "View details",
+    "another": "Open another",
+    "close": "Close",
+    "skip": "Skip",
+    "sound": "Sound effects",
+    "error": "The case wouldn't open. Please try again.",
+    "retry": "Try again",
+    "announce": "You unboxed {{title}} ({{rarity}})"
   }
 }
