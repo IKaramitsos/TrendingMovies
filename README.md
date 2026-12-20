@@ -1,3 +1,5 @@
+> **Outdated:** This README is out of date and will be updated soon.
+
 # Trending Movies
 
 A modern and responsive movie discovery application built with React and Vite, powered by the TMDb API.
