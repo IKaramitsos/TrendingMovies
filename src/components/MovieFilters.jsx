@@ -1,33 +1,14 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 
+import { GENRES } from "../constants/genres.js";
+
 export const DEFAULT_MOVIE_FILTERS = {
   genre: "",
   year: "",
   rating: "",
   sort: "popularity.desc",
 };
-
-const GENRES = [
-  { id: "28", key: "action" },
-  { id: "12", key: "adventure" },
-  { id: "16", key: "animation" },
-  { id: "35", key: "comedy" },
-  { id: "80", key: "crime" },
-  { id: "99", key: "documentary" },
-  { id: "18", key: "drama" },
-  { id: "10751", key: "family" },
-  { id: "14", key: "fantasy" },
-  { id: "36", key: "history" },
-  { id: "27", key: "horror" },
-  { id: "10402", key: "music" },
-  { id: "9648", key: "mystery" },
-  { id: "10749", key: "romance" },
-  { id: "878", key: "scienceFiction" },
-  { id: "53", key: "thriller" },
-  { id: "10752", key: "war" },
-  { id: "37", key: "western" },
-];
 
 const CURRENT_YEAR = new Date().getFullYear();
 const FIRST_YEAR = 1950;
