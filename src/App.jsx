@@ -345,6 +345,7 @@ const App = () => {
                   <MovieCard
                     key={movie.id}
                     movie={movie}
+                    activeGenreId={isSearchActive ? "" : appliedFilters.genre}
                     onSelect={(event) => handleSelectMovie(movie, event)}
                   />
                 ))}
