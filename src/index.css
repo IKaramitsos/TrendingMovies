@@ -5,7 +5,7 @@
   --color-light-100: #f5f5f5;
   --color-light-200: #a1a1aa;
   --color-gray-100: #71717a;
-  --color-dark-100: #111111;
+  --color-dark-100: #171412;
 
   --font-dm-sans: "DM Sans", sans-serif;
 
@@ -37,7 +37,7 @@
 
     font-optical-sizing: auto;
 
-    background: #120807;
+    background: #12100e;
 
     color: white;
   }
@@ -78,7 +78,7 @@
 
     min-width: 0;
 
-    background: #120807;
+    background: #12100e;
   }
 
   :focus-visible {
@@ -99,14 +99,29 @@
 @layer components {
   .page-background {
     position: absolute;
-
     inset: 0;
 
     z-index: 0;
 
     pointer-events: none;
 
-    background: #120807;
+    /* Deep warm charcoal: low saturation, so it stays calm and lets the
+       posters stand out. Matches the lower half of the hero. */
+    background: linear-gradient(#151210, #0e0c0b);
+  }
+
+  /* Fine film grain: a premium, tactile feel that also hides gradient banding. */
+  .page-background::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    opacity: 0.05;
+
+    mix-blend-mode: overlay;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");
   }
 
   .page-container {
@@ -135,10 +150,10 @@
     background: linear-gradient(
             to bottom,
 
-            #623923 0,
-            #623923 var(--hero-split),
-            #120807 var(--hero-split),
-            #120807 100%
+            #51392a 0,
+            #51392a var(--hero-split),
+            #151210 var(--hero-split),
+            #151210 100%
     );
   }
 
